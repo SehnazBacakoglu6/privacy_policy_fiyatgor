@@ -1,1 +1,1 @@
-# privacy_policy_fiyatgor
+# HızlıSoft Fiyat Gör Gizlilik Politikası
